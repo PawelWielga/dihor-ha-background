@@ -4,9 +4,9 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/dihor/dihor-ha-background",
+  "documentation": "https://github.com/PawelWielga/dihor-ha-background",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/dihor/dihor-ha-background/issues",
+  "issue_tracker": "https://github.com/PawelWielga/dihor-ha-background/issues",
   "requirements": [],
   "version": "0.1.7"
 }
