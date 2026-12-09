@@ -15,7 +15,7 @@ Integracja ma ulatwic podmiane tel dla dashboardow Home Assistant. Dziala po str
 
 1. Dodaj to repozytorium w HACS jako custom repository.
 2. Wybierz kategorie `Integration`.
-3. Zainstaluj `Dihor Dashboard Background`.
+3. Zainstaluj `Dashboard Background`.
 4. Zrestartuj Home Assistant.
 5. Dodaj integracje z poziomu `Settings -> Devices & services`.
 
