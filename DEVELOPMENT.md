@@ -27,3 +27,13 @@ python -m py_compile (Get-ChildItem custom_components/dihor_background -Filter *
 ```
 
 Jesli zmiana dotyczy tylko dokumentacji, wystarczy sprawdzenie diffa.
+
+## Wydania
+
+Podnieś `version` w `custom_components/dihor_background/manifest.json` do nowej wersji
+w formacie `X.Y.Z`. Po pushu lub scaleniu PR-a do `main` GitHub Actions tworzy
+tag `vX.Y.Z` i publikuje wydanie z paczką `dihor-ha-background.zip` dla HACS.
+Zmiana innych pól w manifeście pomija publikację.
+
+Możesz również utworzyć tag `vX.Y.Z` zgodny z manifestem i wypchnąć go ręcznie.
+Wypchnięcie tagu uruchamia ten sam workflow.

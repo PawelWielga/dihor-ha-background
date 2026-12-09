@@ -1,5 +1,7 @@
 # Dihor HA Background
 
+<img src="icon.png" alt="Dihor HA Background" width="96" height="96">
+
 Custom integration for Home Assistant installed through HACS.
 
 Integracja ma ulatwic podmiane tel dla dashboardow Home Assistant. Dziala po stronie Home Assistant, dlatego moze:
